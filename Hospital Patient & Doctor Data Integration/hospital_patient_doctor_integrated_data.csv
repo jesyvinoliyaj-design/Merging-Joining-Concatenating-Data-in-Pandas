@@ -1,0 +1,5 @@
+AppointmentID,PatientID,DoctorID,Date,Prescription,Name,Age,Diagnosis,DoctorName,Specialization
+1001,1,101,2025-09-01,Metformin,Alice,30,Diabetes,Dr. Smith,Endocrinologist
+1002,2,102,2025-09-03,Atenolol,Bob,45,Hypertension,Dr. Johnson,Cardiologist
+1003,3,103,2025-09-05,Albuterol,Charlie,28,Asthma,Dr. Lee,Pulmonologist
+1004,1,101,2025-09-10,Insulin,Alice,30,Diabetes,Dr. Smith,Endocrinologist

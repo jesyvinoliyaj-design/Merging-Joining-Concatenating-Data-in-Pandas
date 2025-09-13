@@ -1,0 +1,6 @@
+OrderID,CustomerID,ProductID,Amount,Name,Email,Location,Product,Category,Price
+101,1,201,500,Alice,alice@mail.com,New York,Laptop,Electronics,800
+102,2,202,700,Bob,bob@mail.com,Los Angeles,Phone,Electronics,600
+103,3,203,300,Charlie,charlie@mail.com,Chicago,Keyboard,Accessories,50
+104,1,204,450,Alice,alice@mail.com,New York,Monitor,Electronics,400
+105,4,205,600,David,david@mail.com,Houston,Headset,Accessories,80

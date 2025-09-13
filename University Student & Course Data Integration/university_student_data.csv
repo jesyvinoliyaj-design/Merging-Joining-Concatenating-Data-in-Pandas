@@ -1,0 +1,5 @@
+StudentID,Name,Department,CourseID,CourseName,FacultyName
+1,Alice,Computer Science,101,Data Structures,Dr. Smith
+2,Bob,Physics,102,Quantum Mechanics,Dr. Johnson
+3,Charlie,Mathematics,103,Algebra,Dr. Lee
+4,David,Computer Science,104,Operating Systems,Dr. Brown
